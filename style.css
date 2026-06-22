@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f4e4ba, #f8d57e);
+  padding: 1rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  min-height: 500px;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.enterAmount {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+label {
+  font-weight: 600;
+  color: #444;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid lightgray;
+  outline: none;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+}
+
+.from,
+.to {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.from,
+.to label {
+  text-align: center;
+}
+
+.from img,
+.to img {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  align-self: center;
+}
+
+select {
+  padding: 10px;
+  border: 1px solid #d3d3d3;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.dropdown i {
+  font-size: 1.4rem;
+  color: #666;
+  margin-top: 1rem;
+  position: absolute;
+  top: 10px;
+  left: 45%;
+}
+
+.msg {
+  text-align: center;
+  background: #fff4d6;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #444;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #af4d98;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #943b7f;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 500px) {
+  .container {
+    padding: 1.5rem;
+  }
+
+  .dropdown {
+    gap: 0.7rem;
+  }
+
+  .dropdown i {
+    font-size: 1.1rem;
+  }
+
+  .from img,
+  .to img {
+    width: 35px;
+    height: 35px;
+  }
+}
